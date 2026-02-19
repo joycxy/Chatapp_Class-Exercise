@@ -1,6 +1,6 @@
 # Chat App
 
-A React chatbot with Gemini AI, user auth, MongoDB persistence, and client-side data analysis. Glassmorphism UI with streaming responses, CSV upload, code execution, and interactive charts.
+A React chatbot with Gemini AI, user auth, MongoDB persistence, and client-side data analysis. Glassmorphism UI with a vibrant pink theme, streaming responses, CSV upload, code execution, and interactive charts.
 
 ## How It Works
 
@@ -226,6 +226,7 @@ All packages are installed via `npm install`. Key dependencies:
 - **Tool routing logic** – The app automatically routes requests: client-side JS tools for simple stats, Python code execution for plots and complex models, Google Search for factual queries
 - **Markdown rendering** – AI responses render headers, lists, code blocks, tables, and links
 - **Image support** – Attach images via drag-and-drop, the 📎 button, or paste from clipboard (Ctrl+V)
+- **Pink theme** – Vibrant pink UI with pink gradients, glass panels, and pink accents throughout the interface
 
 ## Chat System Prompt
 
